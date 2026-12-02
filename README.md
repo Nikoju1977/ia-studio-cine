@@ -1,5 +1,19 @@
 # META-STUDIO PRO V6 — Studio Niko Design
 
+<p align="center"><img src="studio-niko-project-cover.svg" width="1200" alt="META-STUDIO PRO — illustration de l'identité graphique Studio Niko" /></p>
+
+**Cinéastes indépendants** · Préproduction, storyboard, timeline et connecteurs vidéo facultatifs.
+
+[Application](https://nikoju1977.github.io/ia-studio-cine/) · [Sauvegarde média](SAUVEGARDE_MEDIA.md) · [Architecture](#architecture-technique) · [Contrôles GitHub](https://github.com/Nikoju1977/ia-studio-cine/actions)
+
+| Repères | État |
+| --- | --- |
+| Preuves | [Contrôle antérieur vérifié](https://github.com/Nikoju1977/ia-studio-cine/actions/runs/45706903068) — consulter la révision associée. |
+| Limites | Génération distante, coût matériel, quotas et qualité de rendu restent conditionnels. |
+
+*La bannière est une illustration graphique, non une capture de l'application. Les droits et attributions restent ceux du dépôt.*
+
+
 **Browser-based filmmaking · Generative video connectors · Editing and media recovery**
 
 [![UI](https://img.shields.io/badge/UI-Vanilla_JS-blue)](index.html) [![Video](https://img.shields.io/badge/video-Canvas%20%2F%20MediaRecorder-blue)](meta-studio-v5-render.js) [![License](https://img.shields.io/badge/license-restricted-lightgrey)](LICENSE.md)
@@ -8,7 +22,6 @@
 
 **STUDIO NIKO DESIGN** · Build smart. Stay lightweight. Create without limits.
 
-> [Insérer ici un GIF de démonstration / Insert demo GIF here]
 
 ## Fiabilisation du 25 novembre 2026 — rendu et connecteurs LTX
 
