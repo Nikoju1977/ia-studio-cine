@@ -83,3 +83,8 @@
   html{scroll-behavior:auto}
   :where(.btn,.nav button,.progress>span,.meter span){transition:none!important}
 }
+
+/* Studio Niko Cinematic System v2 — native CSS */
+:root{--sn-bg:#07131c;--sn-panel:#10232e;--sn-line:#345261;--sn-text:#f2f7f7;--sn-muted:#adbec7;--sn-accent:#80e4d9;--sn-gold:#e9bf7b;--sn-radius:16px}
+:root{--bg:var(--sn-bg);--panel:var(--sn-panel);--raised:#173543;--edge:var(--sn-line);--ink:var(--sn-text);--muted:var(--sn-muted);--gold:var(--sn-gold);--teal:var(--sn-accent);--rad:var(--sn-radius)}.topbar{background:var(--sn-bg)}.mark{background:linear-gradient(135deg,#f2d3a0,#bf9050)}.panel{background:linear-gradient(160deg,#142c36,var(--sn-panel));border-color:var(--sn-line)}.nav button[aria-selected=true]{background:#243a40;border-color:var(--sn-gold)}.nav button:focus-visible,.btn:focus-visible{outline-color:var(--sn-gold)}@media(max-width:700px){.nav{background:#10232ef5;backdrop-filter:none}.topbar{flex-wrap:wrap}.top-status{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){button,select,input,a{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
